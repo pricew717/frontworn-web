@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --color-canvas: #0B0C0B;
+  --color-surface: #161815;
+  --color-line: #262924;
+  --color-khaki: #A49B74;
+  --color-ink: #E8E6DF;
+  --color-muted: #858880;
+}
+
+html {
+  color-scheme: dark;
+  background-color: #0B0C0B;
+  color: #E8E6DF;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: #0B0C0B;
+  color: #E8E6DF;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+dialog:modal {
+  overscroll-behavior: contain;
+}
+
+dialog::backdrop {
+  background-color: rgba(11, 12, 11, 0.94);
+  overflow: hidden;
+  overscroll-behavior: contain;
+}
