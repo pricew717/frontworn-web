@@ -55,7 +55,7 @@ export default function App() {
     <div className="min-h-screen bg-[#0B0C0B] text-[#E8E6DF] selection:bg-[#A49B74] selection:text-[#0B0C0B]">
       {/* 1. ÜST ŞERİT */}
       <header className="border-b border-[#262924] bg-[#0B0C0B]">
-        <div className="mx-auto flex h-14 max-w-[1360px] items-center justify-between px-5 sm:px-8">
+        <div className="flex h-14 w-full items-center justify-between px-5 sm:px-8 lg:px-12">
           <a
             href="#top"
             className="flex items-center focus-visible:outline focus-visible:outline-1 focus-visible:outline-[#A49B74]"
@@ -129,7 +129,7 @@ export default function App() {
             }}
           />
 
-          <div className="relative z-10 mx-auto w-full max-w-[1360px] px-5 pb-10 pt-24 sm:px-8 sm:pb-14">
+          <div className="relative z-10 w-full px-5 pb-10 pt-24 sm:px-8 sm:pb-14 lg:px-12">
             <div className="max-w-3xl">
               <h1 className="font-display text-6xl sm:text-8xl font-bold uppercase leading-[0.88] tracking-[0.04em] text-[#E8E6DF]">
                 FRONTWORN
@@ -168,7 +168,7 @@ export default function App() {
 
         {/* 3. EKRAN GÖRÜNTÜLERİ */}
         <section id="medya" className="border-b border-[#262924] bg-[#0B0C0B] py-14 sm:py-20">
-          <div className="mx-auto max-w-[1360px] px-5 sm:px-8">
+          <div className="w-full px-5 sm:px-8 lg:px-12">
             <div className="mb-6 flex items-baseline justify-between border-b border-[#262924] pb-3">
               <h2 className="font-display text-2xl sm:text-3xl font-bold uppercase tracking-[0.06em] text-[#E8E6DF]">
                 EKRAN GÖRÜNTÜLERİ
@@ -209,7 +209,7 @@ export default function App() {
 
         {/* 4. OYUNDA NELER VAR? */}
         <section id="icerik" className="border-b border-[#262924] bg-[#0B0C0B] py-14 sm:py-20">
-          <div className="mx-auto max-w-[1360px] px-5 sm:px-8">
+          <div className="w-full px-5 sm:px-8 lg:px-12">
             <div className="mb-8 flex items-baseline justify-between">
               <h2 className="font-display text-2xl sm:text-3xl font-bold uppercase tracking-[0.06em] text-[#E8E6DF]">
                 OYUNDA NELER VAR
@@ -242,7 +242,7 @@ export default function App() {
 
         {/* 5. KURULUM & SİSTEM GEREKSİNİMLERİ */}
         <section id="kurulum" className="border-b border-[#262924] bg-[#0B0C0B] py-14 sm:py-20">
-          <div className="mx-auto grid max-w-[1360px] grid-cols-1 gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:gap-16">
+          <div className="grid w-full grid-cols-1 gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:gap-16 lg:px-12">
             <div>
               <h2 className="border-b border-[#262924] pb-3 font-display text-2xl sm:text-3xl font-bold uppercase tracking-[0.06em] text-[#E8E6DF]">
                 KURULUM
@@ -313,7 +313,7 @@ export default function App() {
 
         {/* 6. YAMA NOTLARI */}
         <section id="yama-notlari" className="bg-[#0B0C0B] py-14 sm:py-20">
-          <div className="mx-auto max-w-[1360px] px-5 sm:px-8">
+          <div className="w-full px-5 sm:px-8 lg:px-12">
             <h2 className="border-b border-[#262924] pb-3 font-display text-2xl sm:text-3xl font-bold uppercase tracking-[0.06em] text-[#E8E6DF]">
               YAMA NOTLARI
             </h2>
@@ -355,7 +355,7 @@ export default function App() {
 
       {/* 7. FOOTER */}
       <footer className="border-t border-[#262924] bg-[#0B0C0B]">
-        <div className="mx-auto flex max-w-[1360px] items-center justify-between px-5 py-6 sm:px-8">
+        <div className="flex w-full items-center justify-between px-5 py-6 sm:px-8 lg:px-12">
           <div className="flex items-center gap-4">
             <span className="font-display text-base font-bold uppercase tracking-[0.12em] text-[#E8E6DF]">
               FRONTWORN
