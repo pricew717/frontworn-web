@@ -9,13 +9,13 @@ export const DISCORD_URL = 'https://discord.gg/XwmzYrASQU';
 export const SCREENSHOTS = [
   {
     src: '/images/hero-abrams.jpg',
-    alt: 'M60 MZK Roketsan — Dağ Arazisi',
-    caption: 'M60 MZK Roketsan — Dağ Arazisi',
+    alt: 'M60 MZK ROKETSAN — HÜCUM HATTI',
+    caption: 'M60 MZK ROKETSAN — HÜCUM HATTI',
   },
   {
     src: '/images/screen-leopard.jpg',
-    alt: 'Leopard 2A4 Modernize — İleri Hat',
-    caption: 'Leopard 2A4 Modernize — İleri Hat',
+    alt: 'LEOPARD 2A4 MODERNİZE — DAĞ MEVZİSİ',
+    caption: 'LEOPARD 2A4 MODERNİZE — DAĞ MEVZİSİ',
   },
 ];
 

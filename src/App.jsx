@@ -104,7 +104,7 @@ export default function App() {
         >
           <img
             src="/images/hero-abrams.jpg"
-            alt="M60 MZK Roketsan — Dağ Arazisi"
+            alt="M60 MZK ROKETSAN — HÜCUM HATTI"
             fetchPriority="high"
             width="1920"
             height="1080"
@@ -195,9 +195,9 @@ export default function App() {
                     height="720"
                     className="h-full w-full object-cover"
                   />
-                  <span className="absolute bottom-0 left-0 right-0 flex items-center justify-between border-t border-[#262924] bg-[#0B0C0B]/90 px-3 py-1.5 font-mono text-[11px] uppercase tracking-wider text-[#E8E6DF]">
-                    <span className="truncate">{shot.caption}</span>
-                    <span className="ml-2 shrink-0 text-[#A49B74]">
+                  <span className="absolute bottom-0 left-0 right-0 flex w-full items-center justify-between gap-3 border-t border-[#262924] bg-[#0B0C0B]/90 px-3 py-2 font-mono text-xs sm:text-sm leading-snug uppercase tracking-wider text-[#E8E6DF]">
+                    <span className="min-w-0">{shot.caption}</span>
+                    <span className="shrink-0 text-[#A49B74]">
                       [{String(idx + 1).padStart(2, '0')}]
                     </span>
                   </span>
