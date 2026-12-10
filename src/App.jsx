@@ -42,7 +42,7 @@ const REQUIREMENTS = [
   { label: 'RAM', value: '8 GB (Min) — 16 GB (Önerilen)' },
   { label: 'GPU', value: 'GTX 1050 Ti (Min) / RX 580 - RTX 2060+ (Önerilen)' },
   { label: 'API', value: 'DirectX 11' },
-  { label: 'Alan', value: '~8 GB' },
+  { label: 'Alan', value: '~6.5 GB' },
 ];
 
 export default function App() {

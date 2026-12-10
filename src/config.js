@@ -1,5 +1,5 @@
 export const VERSION = 'v0.9-DEMO';
-export const FILE_SIZE = '3.58 GB';
+export const FILE_SIZE = '3.59 GB';
 
 export const DOWNLOAD_URL =
   'https://huggingface.co/datasets/Pricez/frontworn-demo/resolve/main/Frontworn.rar?download=true';
